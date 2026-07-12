@@ -3,7 +3,7 @@ alexmt@akuity
 ──────────────────────────
 OS ......... macOS, Linux, K8s
 Host ....... Akuity (Co-founder)
-Kernel ..... Co-creator of Argo CD
+Kernel ..... Co-creator of Argoproj
 Uptime ..... shipping Argo since 2018
 Shell ...... Go, mostly
 
