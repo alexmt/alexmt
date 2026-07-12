@@ -1,16 +1,24 @@
-## Hi there 👋
+```
+alexmt@akuity
+──────────────────────────
+OS ......... macOS, Linux, K8s
+Host ....... Akuity (Co-founder)
+Kernel ..... Co-creator of Argo CD
+Uptime ..... shipping Argo since 2018
+Shell ...... Go, mostly
 
-<!--
-**alexmt/alexmt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Languages .. Go, TypeScript, Java, C#
+Spoken ..... English, Russian
+Focus ...... K8s · GitOps · CD · Dev Tooling
 
-Here are some ideas to get you started:
+── Projects ──
+Argo CD ........ 23.5k★
+Argo Workflows . 16.8k★
+Argo Rollouts .. 3.5k★
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+── Contact ──
+Web ....... alexmt.github.io
+LinkedIn .. in/amatyushentsev
+X ......... @a_matyushentsev
+Email ..... AMatyushentsev@gmail.com
+```
